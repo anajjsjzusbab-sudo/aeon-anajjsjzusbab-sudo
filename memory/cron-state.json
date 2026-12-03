@@ -1,12 +1,12 @@
 {
   "heartbeat": {
     "last_dispatch": "2026-12-03T19:59:12Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-02T18:31:27Z",
-    "total_runs": 27,
+    "last_status": "failed",
+    "last_failed": "2026-12-03T19:59:41Z",
+    "total_runs": 28,
     "total_successes": 0,
-    "total_failures": 27,
-    "consecutive_failures": 27,
+    "total_failures": 28,
+    "consecutive_failures": 28,
     "success_rate": 0,
     "last_error": "direct: Not logged in · Please run /login"
   }
